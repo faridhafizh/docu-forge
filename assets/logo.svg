@@ -1,0 +1,35 @@
+<svg width="400" height="150" viewBox="0 0 400 150" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="2" dy="4" stdDeviation="4" flood-opacity="0.15" />
+    </filter>
+  </defs>
+
+  <g transform="translate(20, 25)" filter="url(#shadow)">
+    <!-- Document Base -->
+    <path d="M 20 10 L 60 10 L 80 30 L 80 90 A 10 10 0 0 1 70 100 L 20 100 A 10 10 0 0 1 10 90 L 10 20 A 10 10 0 0 1 20 10 Z"
+          fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+    <!-- Folded Corner -->
+    <path d="M 60 10 L 60 30 L 80 30 Z" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
+
+    <!-- Forge / Anvil Element -->
+    <path d="M 30 65 L 60 65 L 65 75 L 25 75 Z" fill="url(#gradient)"/>
+    <path d="M 40 75 L 50 75 L 50 90 L 40 90 Z" fill="url(#gradient)"/>
+
+    <!-- Sparks / Magic -->
+    <circle cx="65" cy="45" r="3" fill="#F59E0B" />
+    <circle cx="75" cy="55" r="2" fill="#F59E0B" />
+    <circle cx="55" cy="50" r="1.5" fill="#F59E0B" />
+  </g>
+
+  <text x="130" y="85" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="800" font-size="42" fill="#1E293B" letter-spacing="-1">
+    Docu<tspan fill="url(#gradient)">Forge</tspan>
+  </text>
+  <text x="135" y="115" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="500" font-size="14" fill="#64748B" letter-spacing="1.5">
+    HTML TO PDF CONVERSION API
+  </text>
+</svg>
